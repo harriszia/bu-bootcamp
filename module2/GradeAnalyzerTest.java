@@ -35,4 +35,10 @@ public class GradeAnalyzerTest {
         ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(88, 88, 88)); 
         assertEquals(88.0, GradeAnalyzer.calculateAverage(scores)); 
     }
+
+    @Test
+    void calculateAverage_returnsCorrectAverage_forTenScores(){
+        ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(100, 90, 80, 75, 70, 85, 60, 95, 90, 65));
+        assertEquals(81.0, GradeAnalyzer.calculateAverage(scores));
+    }
 }
